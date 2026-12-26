@@ -15,7 +15,7 @@ Upload and run each file in order.
 | sql/05_constraint_tests.sql | Negative tests (run the same day as 04) |
 
 ## Diagram
-![EER](diagrams/eer_diagram.png)
+![EER](diagrams/Hospital_EER.png)
 
 ## NoSQL (MongoDB)
 `nosql/medical_records.js` is a MongoDB playground. Connect to a cluster with MongoDB for VS Code, then choose "MongoDB: Run All From Playground".
