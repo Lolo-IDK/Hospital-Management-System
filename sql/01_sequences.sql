@@ -1,0 +1,6 @@
+-- Surrogate key generators. Gaps in the numbers are normal and harmless.
+CREATE SEQUENCE seq_person_id       START WITH 1000  INCREMENT BY 1 NOCYCLE;
+CREATE SEQUENCE seq_appointment_id  START WITH 5000  INCREMENT BY 1 NOCYCLE;
+CREATE SEQUENCE seq_record_id       START WITH 7000  INCREMENT BY 1 NOCYCLE;
+CREATE SEQUENCE seq_prescription_id START WITH 9000  INCREMENT BY 1 NOCYCLE;
+CREATE SEQUENCE seq_medication_id   START WITH 100   INCREMENT BY 1 NOCYCLE;
